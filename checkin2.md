@@ -16,7 +16,7 @@ Since Check-in 1, I have completed the hardware assembly and programming of my a
 - External motor power supply
 
 
-![Image description](Screenshot 2026-11-30 085018.png)
+![Image description](Z_1.png)
 
 Each component was tested individually before being integrated into one complete system. The DHT11 measures the surrounding temperature, while the potentiometer allows the user to adjust the desired temperature. The LCD displays the measured temperature, desired temperature, and fan operating status.
 
