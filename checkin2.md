@@ -34,8 +34,9 @@ The system can now:
 - Automatically turn the fan on and off.
 - Adjust the motor power using PWM.
 - Display the commanded fan duty cycle on the LCD.
+- 
+![Image description](Z_2.png)
 
-The main functionality of the project is operational.
 
 
 ## 4. Changes to the Original Plan
@@ -48,8 +49,6 @@ These changes included:
 - Connecting the LCD contrast pin directly to ground.
 - Connecting the motor driver's enable pin to Arduino PWM pin 9.
 - Implementing a safety condition that turns off the motor if the temperature sensor fails.
-
-These modifications allowed me to achieve the original project objective without replacing any major components.
 
 ## 5. Final Project Plan
 
