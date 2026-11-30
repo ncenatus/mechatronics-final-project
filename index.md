@@ -23,8 +23,10 @@ The objective of this project is to design an automatic temperature-controlled f
 ### Check-in 1
 
 - [Check-in 1 – Initial Assembly and Research](checkin1.md)
-- 
 
+### Check-in 2 – System Integration and Testing
+- [Check-in 2 – System Integration and Testing](checkin2.md)
+- 
 ## Current Progress
 
 The initial hardware assembly has been completed. The next stage involves verifying the wiring, programming the Arduino, and testing the individual components before integrating the complete system.
