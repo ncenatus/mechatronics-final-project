@@ -28,8 +28,7 @@ The objective of this project is to design an automatic temperature-controlled f
 - [Check-in 2 – System Integration and Testing](checkin2.md)
 
 ## Project Discription 
-([Check-in 2 – System Integration and Testing](checkin2.md)
-d)
+(Project-Discription.md)
 
 ## Current Progress
 
