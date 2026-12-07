@@ -30,7 +30,8 @@ The objective of this project is to design an automatic temperature-controlled f
 ## Project Discription 
 [Discription](Project-Discription.md)
 
-
+## Project Documentation
+[Documentation](Documentation.md)
 
 ## Current Progress
 
