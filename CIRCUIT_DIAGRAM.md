@@ -1,1 +1,1 @@
-<img src="system.png" width="700">
+<img src="CUICUIT DIAGRAM.png" width="700">
