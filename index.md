@@ -33,6 +33,7 @@ The objective of this project is to design an automatic temperature-controlled f
 ## Project Documentation
 [Documentation](Documentation.md)
 
-## Current Progress
+## System diagram
+
 
 The initial hardware assembly has been completed. The next stage involves verifying the wiring, programming the Arduino, and testing the individual components before integrating the complete system.
