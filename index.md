@@ -22,10 +22,10 @@ The objective of this project is to design an automatic temperature-controlled f
 ## Check-in 
 - ### Check-in 1
 
-- [Check-in 1 – Initial Assembly and Research](checkin1.md)
+ - [Check-in 1 – Initial Assembly and Research](checkin1.md)
 
 - ### Check-in 2 – System Integration and Testing
-- [Check-in 2 – System Integration and Testing](checkin2.md)
+ - [Check-in 2 – System Integration and Testing](checkin2.md)
 
 ## Project Discription 
 [Discription](Project-Discription.md)
