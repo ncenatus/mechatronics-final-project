@@ -7,6 +7,8 @@ UNC Charlotte | Fall 2026
 
 The original goal of this project was to design and build an automatic temperature-controlled fan using an Arduino UNO. The system uses a DHT11 sensor to measure the room temperature and a potentiometer to allow the user to select a desired temperature. The Arduino automatically adjusts the fan speed using PWM, while an LCD displays the current temperature, desired temperature, and fan operating percentage. For extra credit, I expanded the original design by incorporating three LED indicators (green, yellow, and red) and an active buzzer. The LEDs provide visual indications of different operating conditions, while the buzzer provides an audible warning when the temperature difference becomes significant. These additional features improve the functionality of the system and demonstrate the integration of multiple actuators and a more advanced control algorithm.
 
+<img src="v.png" width="700">
+
 ## Equipment
 
 - Arduino Uno R3
