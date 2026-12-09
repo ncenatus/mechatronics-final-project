@@ -1,5 +1,2 @@
-<video width="100%" controls>
-  <source src="20261209_101906.mp4" type="video/mp4">
+<video controls width="100%" src="./20261209_101906.mp4">
 </video>
-
-Video
