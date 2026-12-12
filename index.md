@@ -45,6 +45,12 @@ The original goal of this project was to design and build an automatic temperatu
 ## CODE 
 [ARDUINO CODE](CODE.md)
 
+
+
+https://github.com/user-attachments/assets/3fc57e7d-e367-414b-a885-df0fe7236966
+
+
+
 ##  Reflection and Discussion
 Throughout this project, I gained a better understanding of how sensors, actuators, electronic components, and programming work together to create a mechatronic system. I successfully achieved my original goal of building an automatic temperature-controlled fan that adjusts its operating speed based on the difference between the current room temperature and the desired temperature. I also exceeded my original goals by incorporating three LED indicators and a buzzer to provide visual and audible warnings.
 My project could be improved by incorporating a more accurate temperature and humidity sensor, such as the DHT22, and implementing smoother fan speed control. With a larger budget and more time, I would replace the current DC motor with a quieter and more energy-efficient brushless DC fan. To turn this project into a usable commercial product, I would design a protective enclosure, replace the breadboard connections with a printed circuit board, and add a reliable power supply. The system is similar to commercially available temperature-controlled fans and automatic cooling systems. Other possible improvements include wireless control through a smartphone, remote temperature monitoring, and an automatic shutdown feature. These improvements would make the system more reliable, efficient, and convenient for everyday use.
