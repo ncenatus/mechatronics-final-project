@@ -46,8 +46,8 @@ The original goal of this project was to design and build an automatic temperatu
 [ARDUINO CODE](CODE.md)
 
 ## Video Demonstratiom 
-VIDEO.md
 
+ [Check-in 1 – Initial Assembly and Research](VIDEO.md)
 
 
 ##  Reflection and Discussion
