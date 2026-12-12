@@ -47,7 +47,7 @@ The original goal of this project was to design and build an automatic temperatu
 
 ## Video Demonstratiom 
 
- [Check-in 1 – Initial Assembly and Research](VIDEO.md)
+[VIDEO](VIDEO.md)
 
 
 ##  Reflection and Discussion
