@@ -45,9 +45,7 @@ The original goal of this project was to design and build an automatic temperatu
 ## CODE 
 [ARDUINO CODE](CODE.md)
 
-
-
-https://github.com/user-attachments/assets/3fc57e7d-e367-414b-a885-df0fe7236966
+## Video Demonstratiom 
 
 
 
