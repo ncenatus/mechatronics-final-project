@@ -20,6 +20,7 @@ The original goal of this project was to design and build an automatic temperatu
 - Breadboard
 - Jumper wires
 - External power supply
+- 3 LEDs
 
 ## Check-in 
 - ### Check-in 1
